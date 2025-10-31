@@ -70,15 +70,173 @@
     </section>
     <!-- === END HERO SECTION === -->
 
-    <!-- We will add the other sections below -->
+    <!-- === ABOUT ME SECTION === -->
+    <section class="about-section">
+        <div class="about-wrapper">
+            <!-- About Me Text -->
+            <div class="about-text">
+                <h2>About me</h2>
+                <p>
+                    I'm a 18 year student at ORT Belgrano, and I have been
+                    learning front end development for the last three years.
+                    I've created websites, mobile apps and desktop apps. This
+                    year I have also been learning about AI with Python and
+                    Tensorflow.
+                </p>
+                <p>
+                    I have been passionate about technology since I was 10
+                    years old. One of the things I enjoy the most is giving
+                    accessibility and a creative design to the apps I create.
+                </p>
+                <p>
+                    I also speak three languages: Spanish, English and
+                    German.
+                </p>
+                <p>
+                    In my free time, I like listening to music, going to the
+                    gym, hanging up with my friends and playing video
+                    games. I also love to travel around the world and discover
+                    new places.
+                </p>
+            </div>
+
+            <!-- Image Container -->
+            <div class="about-image-container">
+                <img src="/fotos.png" alt="About me photos" class="about-img" />
+            </div>
+        </div>
+    </section>
+    <!-- === END ABOUT ME SECTION === -->
+
+    <!-- === PROJECTS SECTION === -->
+    <section class="projects-section">
+        <div class="projects-wrapper">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project Card 1: LEXI -->
+                <div class="project-card">
+                    <div class="project-header lexi-header">
+                        <img src="/lexi.png" alt="LEXI Logo" />
+                    </div>
+                    <div class="project-content">
+                        <h3>LEXI</h3>
+                        <p>
+                            Desktop app with the aim of
+                            improving the reading skills of
+                            children with dyslexia.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: LearnHub -->
+                <div class="project-card">
+                    <div class="project-header learnhub-header">
+                        <img src="/learnhub.png" alt="LearnHub Logo" />
+                    </div>
+                    <div class="project-content">
+                        <h3>LearnHub</h3>
+                        <p>
+                            Online website aimed to
+                            connect students with private
+                            teachers, in order to arrange
+                            lessons and share study
+                            materials.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: DermaScan -->
+                <div class="project-card">
+                    <div class="project-header dermascan-header">
+                        <img src="/dermascan.png" alt="DermaScan Logo" />
+                    </div>
+                    <div class="project-content">
+                        <h3>DermaScan</h3>
+                        <p>
+                            Mobile application that
+                            detects possible cases of
+                            melanoma (skin cancer) with
+                            AI and offers advice and
+                            information on prevention
+                            and risk factors
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- === END PROJECTS SECTION === -->
+
+    <!-- === SKILLS & TOOLS SECTION === -->
+    <section class="skills-section">
+        <div class="skills-wrapper">
+            <!-- Skills Column -->
+            <div class="skills-column">
+                <h2>Skills</h2>
+                <ul class="skills-list">
+                    <li><img src="/html.png" alt="HTML Icon"> HTML</li>
+                    <li><img src="/css.png" alt="CSS Icon"> CSS</li>
+                    <li><img src="/javascript.png" alt="JavaScript Icon"> JavaScript</li>
+                    <li><img src="/python.png" alt="Python Icon"> Python</li>
+                    <li><img src="/react.png" alt="React Icon"> React</li>
+                </ul>
+            </div>
+            <!-- Tools Column -->
+            <div class="skills-column">
+                <h2>Tools</h2>
+                <ul class="skills-list">
+                    <li><img src="/github-icon.png" alt="GitHub Icon"> GitHub</li>
+                    <li><img src="/vscode.png" alt="VS Code Icon"> Visual Studio Code</li>
+                    <li><img src="/figma.png" alt="Figma Icon"> Figma</li>
+                    <li><img src="/google-colab.png" alt="Google Colab Icon"> Google Colab</li>
+                    <li><img src="/expo-go.png" alt="Expo Go Icon"> Expo Go</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- === END SKILLS & TOOLS SECTION === -->
+
+    <!-- === CONTACT SECTION === -->
+    <section class="contact-section">
+        <div class="contact-wrapper">
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h2>Contact me</h2>
+                <!-- Added on:submit|preventDefault to stop the form from submitting -->
+                <form class="contact-form" on:submit|preventDefault>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="send-button">Send</button>
+                </form>
+            </div>
+            <!-- Contact Image -->
+            <div class="contact-image-container">
+                <!-- Make sure you have this image in your static/public folder! -->
+                <img src="/contact.png" alt="Contact Icon" class="contact-image" />
+            </div>
+        </div>
+    </section>
+    <!-- === END CONTACT SECTION === -->
 
 </div>
 
 <style>
+    /* Import Montserrat font */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
     /* Global Styles */
     :global(body) {
         margin: 0;
-        font-family: 'Montserrat', sans-serif; /* <-- This is the new font
+        font-family: 'Montserrat', sans-serif;
+    }
 
     .page-container {
         min-height: 100vh;
@@ -90,7 +248,7 @@
     .hero-section {
         height: 100vh;
         width: 100%;
-        padding: 2rem; /* p-8 */
+        padding: 1.5rem; /* p-6, slightly smaller for mobile */
         display: flex;
         flex-direction: column;
         box-sizing: border-box; /* Ensures padding doesn't break layout */
@@ -106,8 +264,8 @@
     /* Logo */
     .logo {
         display: block;
-        width: 3.5rem; /* w-14 */
-        height: 3.5rem; /* h-14 */
+        width: 3.5rem;  /* Smaller base size for mobile */
+        height: 3.5rem; /* Smaller base size for mobile */
     }
 
     .logo img {
@@ -120,12 +278,12 @@
     .social-links {
         display: flex;
         align-items: center;
-        gap: 0.75rem; /* space-x-3 */
+        gap: 0.5rem; /* space-x-2, smaller gap for mobile */
     }
 
     .social-link {
-        width: 2.75rem; /* w-11 */
-        height: 2.75rem; /* h-11 */
+        width: 4rem;  /* Increased base size */
+        height: 4rem; /* Increased base size */
         border-radius: 9999px; /* rounded-full */
         display: flex;
         align-items: center;
@@ -139,8 +297,8 @@
     }
 
     .social-link img {
-        width: 100%;
-        height: 100%;
+        width: 80%; /* Slightly smaller than parent for padding */
+        height: 80%;
         object-fit: contain;
     }
 
@@ -167,6 +325,7 @@
     /* Text Content */
     .text-content {
         text-align: center; /* text-center */
+        margin-left: -50px;
     }
 
     .subtitle {
@@ -177,7 +336,7 @@
 
     .title-gradient {
         font-size: 3rem; /* text-5xl */
-        line-height: 1;
+        line-height: 1.1;
         font-weight: 700; /* font-bold */
         margin-top: 0.5rem; /* my-2 */
         margin-bottom: 0.5rem; /* my-2 */
@@ -205,21 +364,336 @@
         height: 15rem; /* h-60 */
         border-radius: 9999px; /* rounded-full */
         object-fit: cover;
-        border: 4px solid #f7fafc; /* border-4 border-gray-100 */
         box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+        /* Removed the border style as it was removed from the HTML */
     }
+
+    /* === About Me Section Styles === */
+    .about-section {
+        min-height: 100vh;
+        width: 100%;
+        padding: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    .about-wrapper {
+        display: flex;
+        flex-direction: column; /* Mobile-first: text on top of images */
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 72rem; /* max-w-6xl */
+        margin: 0 auto;
+        gap: 3rem; /* gap-12 */
+    }
+
+    .about-text {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem; /* Space between paragraphs */
+        max-width: 600px; /* Limits text width for readability */
+    }
+
+    .about-text h2 {
+        font-size: 3rem; /* text-5xl */
+        font-weight: 700; /* font-bold */
+        color: #1a202c;
+        margin: 0; /* Remove default margin */
+    }
+
+    .about-text p {
+        font-size: 1rem; /* text-base, reduced from 1.125rem */
+        line-height: 1.6; /* Adjusted line-height */
+        color: #4a5568; /* text-gray-700 */
+        margin: 0; /* Remove default margin */
+    }
+
+    .about-image-container {
+        flex: 1;
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .about-img {
+        width: 100%;
+        height: auto; /* Maintain aspect ratio */
+        object-fit: cover;
+        border-radius: 0.5rem; /* rounded-lg */
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+    }
+
+    /* === Projects Section Styles === */
+    .projects-section {
+        min-height: 100vh;
+        width: 100%;
+        padding: 4rem 2rem; /* Added more vertical padding */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #f7fafc; /* A very light gray background */
+    }
+
+    .projects-wrapper {
+        width: 100%;
+        max-width: 72rem; /* max-w-6xl */
+        margin: 0 auto;
+    }
+
+    .projects-wrapper h2 {
+        font-size: 3rem; /* text-5xl */
+        font-weight: 700; /* font-bold */
+        color: #1a202c;
+        margin: 0 0 3rem 0; /* Remove top margin, add bottom margin */
+    }
+
+    .projects-grid {
+        display: grid;
+        grid-template-columns: 1fr; /* Mobile-first: 1 column */
+        gap: 2rem;
+    }
+
+    .project-card {
+        background-color: #ffffff;
+        border-radius: 1.5rem; /* rounded-3xl */
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .project-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2.5rem;
+        height: 220px; /* Fixed height for alignment */
+        box-sizing: border-box;
+    }
+
+    .project-header img {
+        height: 120px; /* Fixed logo height */
+        width: auto;
+        object-fit: contain;
+    }
+
+    /* Specific card header styles */
+    .lexi-header {
+        background-color: #a4d3f3; /* Light blue from image */
+    }
+    .learnhub-header {
+        background-color: #2a3a8a; /* Dark blue from image */
+    }
+    .dermascan-header {
+        background-color: #ffffff; /* White background */
+    }
+    .dermascan-header img {
+        height: 60px; /* DermaScan logo is smaller/wider */
+    }
+
+
+    .project-content {
+        padding: 2rem;
+        flex-grow: 1; /* Allows content to fill space */
+    }
+
+    .project-content h3 {
+        font-size: 2.25rem; /* text-4xl */
+        font-weight: 700;
+        margin: 0 0 1rem 0;
+        color: #1a202c;
+        text-align: center; /* Centered project title */
+    }
+
+    .project-content p {
+        font-size: 1.125rem; /* text-lg, made bigger */
+        line-height: 1.7; /* Adjusted line height */
+        color: #4a5568; /* text-gray-700 */
+        margin: 0;
+    }
+
+    /* === Skills & Tools Section Styles === */
+    .skills-section {
+        min-height: 100vh;
+        width: 100%;
+        padding: 4rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #ffffff; /* White background */
+    }
+
+    .skills-wrapper {
+        width: 100%;
+        max-width: 72rem; /* max-w-6xl */
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column; /* Mobile-first: stack columns */
+        gap: 3rem;
+    }
+
+    .skills-column h2 {
+        font-size: 3rem; /* text-5xl */
+        font-weight: 700; /* font-bold */
+        color: #1a202c;
+        margin: 0 0 2rem 0; /* Bottom margin */
+    }
+
+    .skills-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr; /* 1 column on mobile */
+        gap: 1.5rem;
+    }
+
+    .skills-list li {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0; /* Light border */
+        padding: 1rem 1.5rem;
+        border-radius: 1rem; /* rounded-xl */
+        font-size: 1.25rem; /* text-xl */
+        font-weight: 500;
+        color: #2d3748;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+    }
+
+    .skills-list li img {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+    }
+
+    /* === Contact Section Styles === */
+    .contact-section {
+        min-height: 100vh;
+        width: 100%;
+        padding: 4rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #f7fafc; /* Light gray background */
+    }
+
+    .contact-wrapper {
+        width: 100%;
+        max-width: 72rem; /* max-w-6xl */
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column-reverse; /* Form below image on mobile */
+        align-items: center;
+        gap: 3rem;
+    }
+
+    .contact-form-container {
+        flex: 1;
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .contact-form-container h2 {
+        font-size: 3rem; /* text-5xl */
+        font-weight: 700; /* font-bold */
+        color: #1a202c;
+        margin: 0 0 2rem 0; /* Bottom margin */
+    }
+
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-group label {
+        font-size: 1rem;
+        color: #4a5568;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 1rem;
+        border: 1px solid #cbd5e0;
+        border-radius: 0.75rem; /* rounded-xl */
+        font-size: 1rem;
+        font-family: 'Montserrat', sans-serif;
+        background-color: #ffffff;
+    }
+
+    .form-group textarea {
+        resize: vertical;
+    }
+
+    .send-button {
+        background-color: #3b82f6; /* Blue */
+        color: white;
+        font-size: 1.125rem;
+        font-weight: 700;
+        padding: 1rem 2rem;
+        border: none;
+        border-radius: 0.75rem; /* rounded-xl */
+        cursor: pointer;
+        transition: opacity 0.2s;
+        width: auto;
+        align-self: flex-start; /* Don't stretch button */
+    }
+
+    .send-button:hover {
+        opacity: 0.9;
+    }
+
+    .contact-image-container {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .contact-image {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
 
     /* --- Responsive --- */
 
     /* sm: breakpoint (640px) */
     @media (min-width: 640px) {
+        .hero-section {
+            padding: 2rem; /* p-8, larger padding for larger screens */
+        }
+
+        .logo {
+            width: 4rem; /* sm:w-16 */
+            height: 4rem; /* sm:h-16 */
+        }
+
         .social-links {
             gap: 1rem; /* sm:space-x-4 */
         }
 
         .social-link {
-            width: 3rem; /* sm:w-12 */
-            height: 3rem; /* sm:h-12 */
+            width: 5rem; /* Increased size for sm screens */
+            height: 5rem;
         }
 
         .subtitle {
@@ -229,6 +703,7 @@
 
         .title-gradient {
             font-size: 4.5rem; /* sm:text-7xl */
+            line-height: 1;
         }
 
         .title-desc {
@@ -240,6 +715,30 @@
             width: 20rem; /* sm:w-80 */
             height: 20rem; /* sm:h-80 */
         }
+
+        /* About Me Responsive */
+        .about-text h2 {
+            font-size: 4.5rem; /* sm:text-7xl */
+        }
+
+        .about-text p {
+            font-size: 1.125rem; /* sm:text-lg, reduced from 1.25rem */
+        }
+
+        /* Projects Responsive */
+        .projects-wrapper h2 {
+            font-size: 4.5rem; /* sm:text-7xl */
+        }
+
+        /* Skills Responsive */
+        .skills-column h2 {
+            font-size: 4.5rem; /* sm:text-7xl */
+        }
+
+        /* Contact Responsive */
+        .contact-form-container h2 {
+            font-size: 4.5rem; /* sm:text-7xl */
+        }
     }
 
     /* md: breakpoint (768px) */
@@ -250,7 +749,59 @@
 
         .text-content {
             text-align: left; /* md:text-left */
+            flex-shrink: 0; /* Prevents this flex item from shrinking */
+        }
+
+        /* About Me Responsive */
+        .about-wrapper {
+            flex-direction: row; /* Side-by-side layout */
+            align-items: flex-start; /* Align to top */
+        }
+
+        /* Projects Responsive */
+        .projects-grid {
+            /* Still 1 column on tablets, which is fine */
+            /* Or we could do 2 columns? Let's stick to 1 for simplicity. */
+        }
+
+        /* Skills Responsive */
+        .skills-wrapper {
+            flex-direction: row; /* Side-by-side columns on tablet+ */
+            justify-content: space-between;
+        }
+        .skills-column {
+            flex-basis: 48%; /* Each column takes up ~half */
+            max-width: 48%;
+        }
+
+        /* Contact Responsive */
+        .contact-wrapper {
+            flex-direction: row; /* Side-by-side layout */
+            align-items: center;
+        }
+        .contact-form-container {
+            flex-basis: 50%;
+        }
+        .contact-image-container {
+            flex-basis: 50%;
+        }
+    }
+
+    /* lg: breakpoint (1024px) */
+    @media (min-width: 1024px) {
+        .projects-grid {
+            grid-template-columns: repeat(3, 1fr); /* 3 columns on large screens */
+        }
+
+        .skills-wrapper {
+            justify-content: space-around; /* Space them out a bit more */
+        }
+
+        .skills-column {
+            flex-basis: 45%;
+            max-width: 400px; /* Max width for readability */
         }
     }
 
 </style>
+
