@@ -187,11 +187,11 @@
             <div class="skills-column">
                 <h2>Tools</h2>
                 <ul class="skills-list">
-                    <li><img src="/github-icon.png" alt="GitHub Icon"> GitHub</li>
-                    <li><img src="/vscode.png" alt="VS Code Icon"> Visual Studio Code</li>
+                    <li><img src="/github.png" alt="GitHub Icon"> GitHub</li>
+                    <li><img src="/vsc.png" alt="VS Code Icon"> Visual Studio Code</li>
                     <li><img src="/figma.png" alt="Figma Icon"> Figma</li>
-                    <li><img src="/google-colab.png" alt="Google Colab Icon"> Google Colab</li>
-                    <li><img src="/expo-go.png" alt="Expo Go Icon"> Expo Go</li>
+                    <li><img src="/colab.png" alt="Google Colab Icon"> Google Colab</li>
+                    <li><img src="/expogo.png" alt="Expo Go Icon"> Expo Go</li>
                 </ul>
             </div>
         </div>
@@ -225,6 +225,34 @@
         </div>
     </section>
     <!-- === END CONTACT SECTION === -->
+
+    <!-- === FOOTER === -->
+    <footer>
+        <!-- Footer Socials -->
+        <nav class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
+                <img src="/instagram.png" alt="Instagram" />
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
+                <img src="/linkedin.png" alt="LinkedIn" />
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
+                <img src="/github.png" alt="GitHub" />
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
+                <img src="/facebook.png" alt="Facebook" />
+            </a>
+        </nav>
+
+        <!-- Copyright -->
+        <p class="copyright">© Felipe Crespo Sendra 2025</p>
+
+        <!-- Footer Logo -->
+        <a href="/" aria-label="Home" class="footer-icon-link">
+            <img src="/fcs.png" alt="FCS Logo" />
+        </a>
+    </footer>
+    <!-- === END FOOTER === -->
 
 </div>
 
@@ -672,6 +700,44 @@
         height: auto;
         object-fit: contain;
     }
+
+    /* === Footer Styles === */
+    footer {
+        background-color: #374151; /* Dark Gray */
+        padding: 3rem 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem; /* Space between items */
+    }
+
+    .footer-socials {
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem; /* Space between icons */
+    }
+
+    .copyright {
+        color: #e5e7eb; /* Light gray text */
+        font-size: 1rem;
+        margin: 0;
+    }
+
+    .footer-icon-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 3.5rem; /* 56px */
+        height: 3.5rem; /* 56px */
+        background-color: #3b82f6; /* Blue */
+        border-radius: 9999px; /* rounded-full */
+        transition: opacity 0.2s;
+    }
+
+    .footer-icon-link:hover {
+        opacity: 0.8;
+    }
+
 
 
     /* --- Responsive --- */
