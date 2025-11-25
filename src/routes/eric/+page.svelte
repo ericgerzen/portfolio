@@ -15,7 +15,7 @@
         <header class="hero-header">
             <!-- Logo -->
             <a href="/crespo" aria-label="Felipe" class="logo">
-                <img src="/fcs.png" alt="FCS Logo" />
+                <img src="/eg.png" alt="EG Logo" />
             </a>
 
             <!-- Social Media Links -->
