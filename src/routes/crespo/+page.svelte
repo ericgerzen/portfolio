@@ -14,7 +14,7 @@
         <!-- Header: Logo and Socials -->
         <header class="hero-header">
             <!-- Logo -->
-            <a href="/" aria-label="Home" class="logo">
+            <a href="/eric" aria-label="Eric" class="logo">
                 <img src="/fcs.png" alt="FCS Logo" />
             </a>
 
@@ -77,7 +77,7 @@
             <div class="about-text">
                 <h2>About me</h2>
                 <p>
-                    I'm a 18 year student at ORT Belgrano, and I have been
+                    I'm an 18 year student at ORT Belgrano, and I have been
                     learning front end development for the last three years.
                     I've created websites, mobile apps and desktop apps. This
                     year I have also been learning about AI with Python and
@@ -168,7 +168,58 @@
         </div>
     </section>
     <!-- === END PROJECTS SECTION === -->
+    <!-- === SOFT SKILLS SECTION === -->
+    <section class="soft-skills-section">
+        <div class="soft-skills-wrapper">
+            <h2>Soft Skills</h2>
+            <div class="soft-skills-grid">
 
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/approved.png" alt="Checkmark Icon" />
+                    </div>
+                    <h3>Problem-Solving Capacity</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/idea.png" alt="Lightbulb Icon" />
+                    </div>
+                    <h3>Creativity</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/clock.png" alt="Clock Icon" />
+                    </div>
+                    <h3>Time Management</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/strong.png" alt="Flexed Arm Icon" />
+                    </div>
+                    <h3>Resilience</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/brain.png" alt="Brain Icon" />
+                    </div>
+                    <h3>Critical Thinking</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/chat.png" alt="Speech Bubble Icon" />
+                    </div>
+                    <h3>Communication Skills</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- === END SOFT SKILLS SECTION === -->
     <!-- === SKILLS & TOOLS SECTION === -->
     <section class="skills-section">
         <div class="skills-wrapper">
@@ -197,7 +248,37 @@
         </div>
     </section>
     <!-- === END SKILLS & TOOLS SECTION === -->
+    <!-- === LANGUAGES SECTION === -->
+    <section class="languages-section">
+        <div class="languages-wrapper">
+            <h2 class="languages-title">Languages</h2>
 
+            <div class="languages-grid">
+
+                <div class="language-item">
+                    <div class="flag-container">
+                        <img src="/spanish.png" alt="Spanish Flag" />
+                    </div>
+                    <p class="language-name">Español</p>
+                </div>
+
+                <div class="language-item">
+                    <div class="flag-container">
+                        <img src="/english.png" alt="UK Flag" />
+                    </div>
+                    <p class="language-name">English</p>
+                </div>
+
+                <div class="language-item">
+                    <div class="flag-container">
+                        <img src="/german.png" alt="German Flag" />
+                    </div>
+                    <p class="language-name">Deutsch</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
     <!-- === CONTACT SECTION === -->
     <section class="contact-section">
         <div class="contact-wrapper">
@@ -268,7 +349,7 @@
 
     .page-container {
         min-height: 100vh;
-        background-color: #ffffff;
+        background-color: #f7fafc;
         color: #1a202c; /* text-gray-900 */
     }
 
@@ -405,6 +486,7 @@
         align-items: center;
         justify-content: center;
         box-sizing: border-box;
+        background-color: #f7fafc;
     }
 
     .about-wrapper {
@@ -553,7 +635,7 @@
         align-items: center;
         justify-content: center;
         box-sizing: border-box;
-        background-color: #ffffff; /* White background */
+        background-color: #f7fafc; /* White background */
     }
 
     .skills-wrapper {
@@ -866,6 +948,170 @@
         .skills-column {
             flex-basis: 45%;
             max-width: 400px; /* Max width for readability */
+        }
+    }
+
+    .soft-skills-section {
+        min-height: auto; /* Allow height to fit content */
+        width: 100%;
+        padding: 4rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #f7fafc; /* Matches Projects BG for continuity, lets white cards pop */
+    }
+
+    .soft-skills-wrapper {
+        width: 100%;
+        max-width: 72rem;
+        margin: 0 auto;
+    }
+
+    .soft-skills-wrapper h2 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #1a202c;
+        margin: 0 0 3rem 0;
+        text-align: left; /* Aligns title to left as per standard, or center if preferred */
+    }
+
+    .soft-skills-grid {
+        display: grid;
+        grid-template-columns: 1fr; /* Mobile: 1 column */
+        gap: 2rem;
+    }
+
+    .soft-skill-card {
+        background-color: #ffffff;
+        border-radius: 1.5rem; /* Rounded corners like the image */
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        transition: transform 0.2s ease-in-out;
+        height: 100%; /* Ensures uniform height */
+        box-sizing: border-box;
+    }
+
+    .soft-skill-card:hover {
+        transform: translateY(-5px); /* Subtle lift effect on hover */
+    }
+
+    .soft-icon-container {
+        width: 5rem;
+        height: 5rem;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .soft-icon-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .soft-skill-card h3 {
+        font-size: 1.25rem;
+        font-weight: 600; /* Semi-bold */
+        color: #1a202c;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    /* Responsive adjustments for Soft Skills */
+    @media (min-width: 640px) {
+        .soft-skills-wrapper h2 {
+            font-size: 4.5rem;
+        }
+    }
+
+    @media (min-width: 768px) {
+        .soft-skills-grid {
+            grid-template-columns: repeat(2, 1fr); /* Tablet: 2 columns */
+        }
+    }
+
+    @media (min-width: 1024px) {
+        .soft-skills-grid {
+            grid-template-columns: repeat(3, 1fr); /* Desktop: 3 columns (Like the image) */
+        }
+    }
+    .languages-section {
+        width: 100%;
+        padding: 4rem 2rem; /* Consistent padding */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #f7fafc; /* Light Gray background */
+    }
+
+    .languages-wrapper {
+        width: 100%;
+        max-width: 72rem;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .languages-title {
+        font-size: 3rem; /* Starts large */
+        font-weight: 700;
+        margin: 0 0 10rem 0;
+
+        /* Specific Red-to-Purple Gradient from image */
+        background-image: linear-gradient(to right, #ef4444, #6366f1);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .languages-grid {
+        display: flex;
+        justify-content: center; /* Center items in the row */
+        gap: 10rem; /* Wide gap between flags */
+        flex-wrap: wrap; /* Wrap to next line on small screens */
+    }
+
+    .language-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .flag-container {
+        width: 8rem;  /* Size of the circle */
+        height: 8rem;
+        border-radius: 50%; /* Makes it a perfect circle */
+        overflow: hidden;   /* Crops the image to the circle */
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        background-color: #fff; /* Fallback */
+    }
+
+    .flag-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures flag covers the circle completely */
+    }
+
+    .language-name {
+        font-size: 1.5rem; /* text-2xl */
+        font-weight: 500;
+        color: #1a202c;
+        margin: 0;
+    }
+
+    /* Responsive adjustments */
+    @media (min-width: 640px) {
+        .languages-title {
+            font-size: 4.5rem; /* Larger title on desktop */
         }
     }
 

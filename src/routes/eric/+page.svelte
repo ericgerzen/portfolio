@@ -14,7 +14,7 @@
         <!-- Header: Logo and Socials -->
         <header class="hero-header">
             <!-- Logo -->
-            <a href="/" aria-label="Home" class="logo">
+            <a href="/crespo" aria-label="Felipe" class="logo">
                 <img src="/fcs.png" alt="FCS Logo" />
             </a>
 
@@ -59,8 +59,8 @@
                 <!-- Profile Image -->
                 <div class="profile-image-wrapper">
                     <img
-                            src="facha.png"
-                            alt="Felipe Crespo Sendra"
+                            src="eric.png"
+                            alt="Eric Gerzenstein"
                             class="profile-image"
                     />
                 </div>
@@ -77,32 +77,31 @@
             <div class="about-text">
                 <h2>About me</h2>
                 <p>
-                    I'm a 18 year student at ORT Belgrano, and I have been
-                    learning front end development for the last three years.
-                    I've created websites, mobile apps and desktop apps. This
-                    year I have also been learning about AI with Python and
-                    Tensorflow.
+                    I’m an 18 year old student at ORT Belgrano, in the IT specialty
+                    given my passion for coding. For the last three years, i have
+                    been learning a lot about programming and computer science, and
+                    have taken a keen interest in back-end development. I've also
+                    taken part in three different school projects, as well as having
+                    competed in the national mathematics olympiads, having reached
+                    the final, national stage three times.
                 </p>
                 <p>
-                    I have been passionate about technology since I was 10
-                    years old. One of the things I enjoy the most is giving
-                    accessibility and a creative design to the apps I create.
+                    In the future, I aim to study computer science and use my knowledge
+                    to create useful solutions to real world problems.
                 </p>
                 <p>
-                    I also speak three languages: Spanish, English and
-                    German.
+                    I also am proficient in both Spanish and English, as well as having
+                    some basic knowledge of Portuguese and Russian.
                 </p>
                 <p>
-                    In my free time, I like listening to music, going to the
-                    gym, hanging up with my friends and playing video
-                    games. I also love to travel around the world and discover
-                    new places.
+                    In my free time, I like playing the guitar, going to the gym, and
+                    playing chess online.
                 </p>
             </div>
 
             <!-- Image Container -->
             <div class="about-image-container">
-                <img src="/fotos.png" alt="About me photos" class="about-img" />
+                <img src="/ericgustos.png" alt="About me photos" class="about-img" />
             </div>
         </div>
     </section>
@@ -117,14 +116,13 @@
                 <!-- Project Card 1: LEXI -->
                 <div class="project-card">
                     <div class="project-header lexi-header">
-                        <img src="/lexi.png" alt="LEXI Logo" />
+                        <img src="/reflexmaster.png" alt="reflexmaster Logo" />
                     </div>
                     <div class="project-content">
-                        <h3>LEXI</h3>
+                        <h3>Reflex Master</h3>
                         <p>
-                            Desktop app with the aim of
-                            improving the reading skills of
-                            children with dyslexia.
+                            A physical game made to help
+                            people train their reflex speed.
                         </p>
                     </div>
                 </div>
@@ -132,16 +130,14 @@
                 <!-- Project Card 2: LearnHub -->
                 <div class="project-card">
                     <div class="project-header learnhub-header">
-                        <img src="/learnhub.png" alt="LearnHub Logo" />
+                        <img src="/formai.png" alt="FormAI Logo" />
                     </div>
                     <div class="project-content">
-                        <h3>LearnHub</h3>
+                        <h3>FormAI</h3>
                         <p>
-                            Online website aimed to
-                            connect students with private
-                            teachers, in order to arrange
-                            lessons and share study
-                            materials.
+                            AI web application that helps
+                            the user correct their posture
+                            when performing a physical exercise.
                         </p>
                     </div>
                 </div>
@@ -149,17 +145,14 @@
                 <!-- Project Card 3: DermaScan -->
                 <div class="project-card">
                     <div class="project-header dermascan-header">
-                        <img src="/dermascan.png" alt="DermaScan Logo" />
+                        <img src="/techmarketba.png" alt="TechMarketBA Logo" />
                     </div>
                     <div class="project-content">
-                        <h3>DermaScan</h3>
+                        <h3>TechMarketBA</h3>
                         <p>
-                            Mobile application that
-                            detects possible cases of
-                            melanoma (skin cancer) with
-                            AI and offers advice and
-                            information on prevention
-                            and risk factors
+                            E-commerce platform for buying
+                            and selling refurbished technology
+                            products in Buenos Aires.
                         </p>
                     </div>
                 </div>
@@ -168,7 +161,58 @@
         </div>
     </section>
     <!-- === END PROJECTS SECTION === -->
+    <!-- === SOFT SKILLS SECTION === -->
+    <section class="soft-skills-section">
+        <div class="soft-skills-wrapper">
+            <h2>Soft Skills</h2>
+            <div class="soft-skills-grid">
 
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/approved.png" alt="Checkmark Icon" />
+                    </div>
+                    <h3>Problem-Solving Capacity</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/idea.png" alt="Lightbulb Icon" />
+                    </div>
+                    <h3>Creativity</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/clock.png" alt="Clock Icon" />
+                    </div>
+                    <h3>Time Management</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/strong.png" alt="Flexed Arm Icon" />
+                    </div>
+                    <h3>Work under pressure</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/brain.png" alt="Brain Icon" />
+                    </div>
+                    <h3>Critical Thinking</h3>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="soft-icon-container">
+                        <img src="/chat.png" alt="Speech Bubble Icon" />
+                    </div>
+                    <h3>Teamwork</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- === END SOFT SKILLS SECTION === -->
     <!-- === SKILLS & TOOLS SECTION === -->
     <section class="skills-section">
         <div class="skills-wrapper">
@@ -177,10 +221,10 @@
                 <h2>Skills</h2>
                 <ul class="skills-list">
                     <li><img src="/html.png" alt="HTML Icon"> HTML</li>
-                    <li><img src="/css.png" alt="CSS Icon"> CSS</li>
+                    <li><img src="/typescript.png" alt="CSS Icon"> Typescript</li>
                     <li><img src="/javascript.png" alt="JavaScript Icon"> JavaScript</li>
                     <li><img src="/python.png" alt="Python Icon"> Python</li>
-                    <li><img src="/react.png" alt="React Icon"> React</li>
+                    <li><img src="/svelte.png" alt="React Icon"> Svelte</li>
                 </ul>
             </div>
             <!-- Tools Column -->
@@ -189,15 +233,45 @@
                 <ul class="skills-list">
                     <li><img src="/github.png" alt="GitHub Icon"> GitHub</li>
                     <li><img src="/vsc.png" alt="VS Code Icon"> Visual Studio Code</li>
-                    <li><img src="/figma.png" alt="Figma Icon"> Figma</li>
-                    <li><img src="/colab.png" alt="Google Colab Icon"> Google Colab</li>
-                    <li><img src="/expogo.png" alt="Expo Go Icon"> Expo Go</li>
+                    <li><img src="/webstorm.png" alt="Figma Icon"> Webstorm</li>
+                    <li><img src="/pgadmin.png" alt="Google Colab Icon"> PG Admin</li>
+                    <li><img src="/postman.png" alt="Expo Go Icon"> Postman</li>
                 </ul>
             </div>
         </div>
     </section>
     <!-- === END SKILLS & TOOLS SECTION === -->
+    <!-- === LANGUAGES SECTION === -->
+    <section class="languages-section">
+        <div class="languages-wrapper">
+            <h2 class="languages-title">Languages</h2>
 
+            <div class="languages-grid">
+
+                <div class="language-item">
+                    <div class="flag-container">
+                        <img src="/spanish.png" alt="Spanish Flag" />
+                    </div>
+                    <p class="language-name">Español</p>
+                </div>
+
+                <div class="language-item">
+                    <div class="flag-container">
+                        <img src="/english.png" alt="UK Flag" />
+                    </div>
+                    <p class="language-name">English</p>
+                </div>
+
+                <div class="language-item">
+                    <div class="flag-container">
+                        <img src="/portugués.png" alt=" Flag" />
+                    </div>
+                    <p class="language-name">Portugués</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
     <!-- === CONTACT SECTION === -->
     <section class="contact-section">
         <div class="contact-wrapper">
@@ -245,7 +319,7 @@
         </nav>
 
         <!-- Copyright -->
-        <p class="copyright">© Felipe Crespo Sendra 2025</p>
+        <p class="copyright">© Eric Gerzenstein 2025</p>
 
         <!-- Footer Logo -->
         <a href="/" aria-label="Home" class="footer-icon-link">
@@ -268,7 +342,7 @@
 
     .page-container {
         min-height: 100vh;
-        background-color: #ffffff;
+        background-color: #f7fafc;
         color: #1a202c; /* text-gray-900 */
     }
 
@@ -405,6 +479,7 @@
         align-items: center;
         justify-content: center;
         box-sizing: border-box;
+        background-color: #f7fafc;
     }
 
     .about-wrapper {
@@ -511,10 +586,10 @@
 
     /* Specific card header styles */
     .lexi-header {
-        background-color: #a4d3f3; /* Light blue from image */
+        background-color: #2276A5; /* Light blue from image */
     }
     .learnhub-header {
-        background-color: #2a3a8a; /* Dark blue from image */
+        background-color: #1A92EB; /* Dark blue from image */
     }
     .dermascan-header {
         background-color: #ffffff; /* White background */
@@ -553,7 +628,7 @@
         align-items: center;
         justify-content: center;
         box-sizing: border-box;
-        background-color: #ffffff; /* White background */
+        background-color: #f7fafc; /* White background */
     }
 
     .skills-wrapper {
@@ -866,6 +941,170 @@
         .skills-column {
             flex-basis: 45%;
             max-width: 400px; /* Max width for readability */
+        }
+    }
+
+    .soft-skills-section {
+        min-height: auto; /* Allow height to fit content */
+        width: 100%;
+        padding: 4rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #f7fafc; /* Matches Projects BG for continuity, lets white cards pop */
+    }
+
+    .soft-skills-wrapper {
+        width: 100%;
+        max-width: 72rem;
+        margin: 0 auto;
+    }
+
+    .soft-skills-wrapper h2 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #1a202c;
+        margin: 0 0 3rem 0;
+        text-align: left; /* Aligns title to left as per standard, or center if preferred */
+    }
+
+    .soft-skills-grid {
+        display: grid;
+        grid-template-columns: 1fr; /* Mobile: 1 column */
+        gap: 2rem;
+    }
+
+    .soft-skill-card {
+        background-color: #ffffff;
+        border-radius: 1.5rem; /* Rounded corners like the image */
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        transition: transform 0.2s ease-in-out;
+        height: 100%; /* Ensures uniform height */
+        box-sizing: border-box;
+    }
+
+    .soft-skill-card:hover {
+        transform: translateY(-5px); /* Subtle lift effect on hover */
+    }
+
+    .soft-icon-container {
+        width: 5rem;
+        height: 5rem;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .soft-icon-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .soft-skill-card h3 {
+        font-size: 1.25rem;
+        font-weight: 600; /* Semi-bold */
+        color: #1a202c;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    /* Responsive adjustments for Soft Skills */
+    @media (min-width: 640px) {
+        .soft-skills-wrapper h2 {
+            font-size: 4.5rem;
+        }
+    }
+
+    @media (min-width: 768px) {
+        .soft-skills-grid {
+            grid-template-columns: repeat(2, 1fr); /* Tablet: 2 columns */
+        }
+    }
+
+    @media (min-width: 1024px) {
+        .soft-skills-grid {
+            grid-template-columns: repeat(3, 1fr); /* Desktop: 3 columns (Like the image) */
+        }
+    }
+    .languages-section {
+        width: 100%;
+        padding: 4rem 2rem; /* Consistent padding */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        background-color: #f7fafc; /* Light Gray background */
+    }
+
+    .languages-wrapper {
+        width: 100%;
+        max-width: 72rem;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .languages-title {
+        font-size: 3rem; /* Starts large */
+        font-weight: 700;
+        margin: 0 0 10rem 0;
+
+        /* Specific Red-to-Purple Gradient from image */
+        background-image: linear-gradient(to right, #ef4444, #6366f1);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .languages-grid {
+        display: flex;
+        justify-content: center; /* Center items in the row */
+        gap: 10rem; /* Wide gap between flags */
+        flex-wrap: wrap; /* Wrap to next line on small screens */
+    }
+
+    .language-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .flag-container {
+        width: 8rem;  /* Size of the circle */
+        height: 8rem;
+        border-radius: 50%; /* Makes it a perfect circle */
+        overflow: hidden;   /* Crops the image to the circle */
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        background-color: #fff; /* Fallback */
+    }
+
+    .flag-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures flag covers the circle completely */
+    }
+
+    .language-name {
+        font-size: 1.5rem; /* text-2xl */
+        font-weight: 500;
+        color: #1a202c;
+        margin: 0;
+    }
+
+    /* Responsive adjustments */
+    @media (min-width: 640px) {
+        .languages-title {
+            font-size: 4.5rem; /* Larger title on desktop */
         }
     }
 
