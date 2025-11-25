@@ -1115,5 +1115,26 @@
         }
     }
 
+    .about-text h2,
+    .projects-wrapper h2,
+    .soft-skills-wrapper h2,
+    .skills-column h2,
+    .contact-form-container h2,
+    .languages-title {
+        /* 1. The exact gradient from your Hero section */
+        background-image: linear-gradient(to right, #ef4444, #3b82f6);
+
+        /* 2. Clip the background to the text shape */
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        /* 3. Make the text transparent so the background shows through */
+        color: transparent;
+
+        /* 4. IMPORTANT: Fits the box to the text width so the gradient
+           doesn't stretch across the empty whitespace of the page */
+        display: inline-block;
+    }
+
 </style>
 

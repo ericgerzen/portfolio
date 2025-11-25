@@ -151,7 +151,7 @@
                         <h3>TechMarketBA</h3>
                         <p>
                             E-commerce platform for buying
-                            and selling refurbished technology
+                            and selling used technology
                             products in Buenos Aires.
                         </p>
                     </div>
@@ -266,7 +266,7 @@
                     <div class="flag-container">
                         <img src="/portugués.png" alt=" Flag" />
                     </div>
-                    <p class="language-name">Portugués</p>
+                    <p class="language-name">Português</p>
                 </div>
 
             </div>
@@ -323,7 +323,7 @@
 
         <!-- Footer Logo -->
         <a href="/" aria-label="Home" class="footer-icon-link">
-            <img src="/fcs.png" alt="FCS Logo" />
+            <img src="/eg.png" alt="EG Logo" />
         </a>
     </footer>
     <!-- === END FOOTER === -->
@@ -1106,6 +1106,27 @@
         .languages-title {
             font-size: 4.5rem; /* Larger title on desktop */
         }
+    }
+
+    .about-text h2,
+    .projects-wrapper h2,
+    .soft-skills-wrapper h2,
+    .skills-column h2,
+    .contact-form-container h2,
+    .languages-title {
+        /* 1. The exact gradient from your Hero section */
+        background-image: linear-gradient(to right, #ef4444, #3b82f6);
+
+        /* 2. Clip the background to the text shape */
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        /* 3. Make the text transparent so the background shows through */
+        color: transparent;
+
+        /* 4. IMPORTANT: Fits the box to the text width so the gradient
+           doesn't stretch across the empty whitespace of the page */
+        display: inline-block;
     }
 
 </style>
